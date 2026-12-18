@@ -23,6 +23,7 @@ app.use(express.json());
 
 // Route files
 const giftRoutes = require('./routes/giftRoutes');
+const authRoutes = require('./routes/authRoutes');
 //{{insert code here}}
 
 const searchRoutes = require('./routes/searchRoutes');
@@ -36,6 +37,7 @@ app.use(pinoHttp({ logger }));
 
 // Use Routes
 app.use('/api/gifts', giftRoutes);
+app.use('/api/auth', authRoutes);
 //{{insert code here}}
 
 app.use('/api/search', searchRoutes);
